@@ -1,0 +1,330 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Sitewise • Pulse work orders v8</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px Arial,sans-serif;color:#1c2337;background:#f6f7fb;--p:#6844df;--l:#e5e7ef;--m:#666f84}button,input,select,textarea{font:inherit;color:inherit;font-size:14px;border:1px solid var(--l);background:white;padding:10px 13px;border-radius:8px;min-width:0}button,select,tr[data],.metric{cursor:pointer}button:hover,tr[data]:hover,.metric:hover{background:#f5f3ff}button,.flex,nav,.head,.row,header,.legend{display:flex;align-items:center;gap:10px}button{font-weight:500;justify-content:center}svg{width:19px;height:19px;flex:none}aside{position:fixed;inset:0 auto 0 0;background:#fff;border-right:1px solid var(--l);width:220px;padding:0 15px 18px;display:flex;flex-direction:column;z-index:3;overflow:auto}.brand{font-size:23px;font-weight:700;letter-spacing:-1px;height:72px;padding-left:10px}.brand svg{width:33px;height:36px}nav{align-items:stretch;flex-direction:column;gap:5px}nav button,.plain{background:none;border:0;justify-content:flex-start;color:#50596e;gap:13px;padding:12px}nav button.active{color:var(--p);background:#f0ecff;font-weight:bold}small{font-size:13px;color:var(--m)}nav small{font-size:12px;letter-spacing:1.3px;margin:25px 12px 9px;font-weight:bold}main{margin-left:220px}header{background:white;height:72px;border-bottom:1px solid var(--l);padding:0 3%}.push{margin-left:auto}.avatar,.ico{display:grid;place-items:center;border-radius:50%;background:#eae4ff;color:#613bd1;font-size:14px;font-weight:bold;width:37px;height:37px;flex:none}.ico{border-radius:10px;width:40px;height:40px}.ico svg{width:22px;height:22px}.profile{padding:16px 8px 0;border-top:1px solid var(--l);font-size:14px;line-height:1.5}.primary{background:var(--p);color:white;border-color:var(--p);font-weight:bold;padding:11px 16px}.primary:hover{background:#5231bd}#content{width:94%;margin:30px auto;max-width:1540px}.head,.row{justify-content:space-between;flex-wrap:wrap}.head{margin-bottom:23px}h1,h2,p{margin:0}h1{font-size:29px;letter-spacing:-1px}p{color:var(--m);font-size:14px;margin-top:7px;line-height:1.5}h2{font-size:17px;letter-spacing:-.3px}.grid,.charts,.fields{display:grid;gap:18px;grid-template-columns:repeat(4,1fr);margin-bottom:20px}.card{background:white;border:1px solid var(--l);border-radius:14px;padding:21px;min-width:0;box-shadow:0 2px 4px #12173c03}.metric{display:block;text-align:left;width:100%}.metric b{font-size:32px;display:block;margin-top:10px;letter-spacing:-1px}.metric .ico{float:right}.metric span{color:#545d73}.charts{grid-template-columns:1.6fr 1fr}.legend{font-size:14px;color:#525a70}.dot{width:10px;height:10px;display:inline-block;border-radius:3px;margin-right:7px}.donut{width:48%;max-width:180px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center}.centre{background:white;border-radius:50%;width:74%;height:74%;display:grid;align-content:center;text-align:center;gap:3px}.centre b{font-size:30px}.graph{height:217px;display:flex;align-items:center;justify-content:space-evenly;gap:8%}.graph>div:last-child{flex:1}.graph button{width:100%;padding:10px 2px;border:none;justify-content:space-between}.bars{position:relative;height:161px;margin:22px 0 34px 26px;display:flex;justify-content:space-around}.line{position:absolute;border-top:1px dashed var(--l);width:100%;pointer-events:none}.line small{position:absolute;right:102%;top:-8px}.pair{width:10%;display:flex;gap:4px;align-items:end;justify-content:center;position:relative}.pair i{width:34%;max-width:24px;border-radius:5px 5px 0 0}.pair small{position:absolute;bottom:-25px}.pair:hover:before{content:attr(data-tip);background:#20253b;color:white;padding:6px;position:absolute;bottom:55%;z-index:1;border-radius:6px;font-size:13px}.table{padding:0;overflow:hidden}.table>.row{padding:15px 21px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;white-space:nowrap}th,td{padding:16px;border-top:1px solid #edf0f4}th{background:#fafbfc;color:#626b80;font-size:13px;text-transform:none;padding-block:13px}td:first-child,th:first-child{padding-left:21px}td:first-child,.link{color:var(--p);font-weight:600}.link{border:none;padding:6px}.badge{border-radius:20px;padding:5px 10px;display:inline-block;font-size:13px}.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}select{appearance:none;padding-right:32px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23656a79' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 9px center}header select{border:none;padding-left:0;font-weight:bold;max-width:190px}.search{background:#f6f7fb;border:1px solid #edeef4;border-radius:9px;color:var(--m);padding:0 10px;gap:3px}.search input{border:none;background:none;width:205px}dialog{border:none;border-radius:16px;width:min(560px,95vw);color:inherit;padding:24px}dialog::backdrop{background:#15173165}.fields{grid-template-columns:1fr 1fr;margin:20px 0}label{display:grid;gap:7px;font-size:14px;min-width:0}.wide{grid-column:1/-1}textarea{height:80px}.danger{color:#c02b47}#menu{display:none}.empty{text-align:center;padding:36px;color:var(--m)}.wrap{flex-wrap:wrap}.bell{position:relative}.bell:after{content:'';position:absolute;background:#f05365;border:2px solid white;border-radius:100%;width:7px;height:7px;top:8px;right:9px}
+@media(max-width:1120px){.charts{grid-template-columns:1.35fr 1fr}.card:not(.table){padding:16px}.grid,.charts{gap:12px}.metric .ico{width:30px;height:30px}.graph{gap:4%}}
+@media(max-width:980px){aside{display:none}aside.show{display:flex;box-shadow:0 0 0 100vw #15173155}main{margin:0}#menu{display:flex}}
+@media(max-width:740px){.grid{grid-template-columns:1fr 1fr}.charts{grid-template-columns:1fr}.search{display:none}header{gap:5px;height:60px}h1{font-size:24px}.metric .ico{float:none;margin-bottom:10px}.head button{font-size:14px}#content{margin-top:20px}.fields{gap:12px}.graph{gap:9%}.metric b{font-size:27px}.head p{display:none}.primary{padding:10px}.filters>*{max-width:100%}}
+main{margin:0}header{justify-content:space-between}.brand{padding:0;height:auto}.metric{height:100%}.filters input{flex:1;min-width:170px}.scroll{max-height:60vh}th{position:sticky;top:0;z-index:1}@media(max-width:550px){.brand{font-size:20px}.metric{padding:12px!important}}
+.detailnav{margin-bottom:24px}.muted,dt{color:var(--m);font-size:14px}.detailgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px;align-items:start}.stack{display:grid;gap:16px;min-width:0}.copy,dd{overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.55}.copy{margin-top:14px}.data dl{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin:18px 0 0}.data dl div{min-width:0}dd{margin:4px 0 0;font-size:15px}.personal{position:sticky;top:16px}.personal textarea{resize:vertical;height:124px;line-height:1.5}.personal .primary{width:100%;margin-top:14px}.deadline{padding:12px;border-radius:10px;color:#5131a7;background:#eeeaff}.desc{border-left:4px solid #8263ec}.personal input{accent-color:#6944d7}#reader{font-weight:600}.stagefields{gap:16px}header{gap:6px}.compact{max-width:255px;overflow:hidden;text-overflow:ellipsis}
+.dark{color-scheme:dark;background:#11151c}.dark body{--l:#343d4e;--m:#b0bdd1;--p:#b49bff;color:#e5eaf3;background:#11151c}.dark header,.dark .card,.dark dialog{background:#1b212c;color:#e5eaf3}.dark dialog{border:1px solid var(--l)}.dark :is(input,textarea,select,button,th){background-color:#232c39;color:#e0e7f1;border-color:#3c485b}.dark .card.metric{background:#1b212c}.dark .metric span,.dark .plain,.dark th{color:#becbe0}.dark td,.dark th,.dark header{border-color:var(--l)}.dark .primary{background:#7353db;color:#fff}.dark .link,.dark td:first-child{color:#c2aeff}.dark .deadline{background:#332d4e;color:#d8c9ff}.dark .danger{color:#ff98a6}.dark tr[data]:hover,.dark button:hover,.dark .card.metric:hover{background:#30394c}.dark .primary:hover{background:#8264ea}.dark .badge{color:#202634;filter:brightness(.87)}.dark #total0{color:#c5afff!important}.dark #total1{color:#ff90a3!important}.dark #total2{color:#ffc579!important}.dark #total3{color:#63dbcf!important}.dark ::placeholder{color:#a5b2c6}.dark ::selection{background:#614abc;color:white}.dark select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23bcc8dd' stroke-width='1.6'/%3E%3C/svg%3E")}.dark dialog::backdrop{background:#0009}
+@media(max-width:900px){.detailgrid{grid-template-columns:1fr}.personal{position:static}.stack{display:contents}.desc{order:-2}.personal{order:-1}}@media(max-width:550px){.stagefields{grid-template-columns:1fr}.head h1{overflow-wrap:anywhere}.brand{font-size:19px}.detailgrid{gap:12px}}
+ 
+.tools7,.search7{display:flex;align-items:center;gap:12px}.tools7{margin-bottom:14px;flex-wrap:wrap}.search7{padding:0 12px;flex:1;min-width:min(300px,100%);background:white;border:1px solid #c4c9db;border-radius:9px;color:var(--m)}.search7 input{background:transparent;color:var(--text,#202638);padding:13px 0;border:0;width:100%;font-size:16px}.search7:focus-within{outline:2px solid var(--p)}.search7 input:focus{outline:none}.dark .search7,.dark .search7 input{background:#232c39;color:#e0e7f1;border-color:#495873}.order7{font-size:14px}.order7 button{min-width:130px;color:var(--p);font-weight:600}.done7{display:inline-block;padding:5px 10px;font-size:13px;font-weight:bold;color:#056146;background:#d7f7e9;border-radius:16px}.dark .done7{background:#14493d;color:#9df7cf}.colsort,.dark .colsort{background:transparent;color:inherit;border:0;font-weight:bold;padding:4px 0;font-size:13px}.colsort:hover,.dark .colsort:hover,th[aria-sort=ascending] button,th[aria-sort=descending] button{color:var(--p)}th[aria-sort]{padding-block:8px}.filters select{max-width:100%}@media(max-width:550px){.order7{width:100%;gap:6px}.order7 select{flex:1}.order7 button{padding-inline:6px;min-width:0}.search7{min-width:100%}}
+ 
+.ver{letter-spacing:0;background:#eae4ff;color:#5035ad;padding:4px 8px;border-radius:7px}
+.listbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:18px 0}
+.pills{display:flex;flex-wrap:wrap;gap:6px}.pills button{font-weight:600}.pills button[aria-pressed=true],.dark .pills button[aria-pressed=true]{color:white;background:#6742d5;border-color:#6742d5}
+.pills span{font-size:13px}.order7{flex-wrap:wrap}.order7 button{min-width:auto}.move8{font-size:13px;padding:6px 25px 6px 9px;width:100px}
+@media(max-width:650px){.pills button{font-size:13px;padding:9px}.tools7{display:grid;grid-template-columns:1fr}.order7 select{min-width:128px}.brand{gap:5px}}
+</style>
+<main><header><div class="brand flex"><svg viewBox="0 0 36 36"><path fill="#6742df" d="M2 10L18 1l16 9-16 9zM2 16l5-3 11 6 11-6 5 3-16 10zM2 23l5-3 11 6 11-6 5 3-16 11z"/></svg>Sitewise <small class=ver>v8</small></div><button id=reader onclick="toggleReader()">☾ Dark reader</button></header><div id=content></div></main><dialog id=box></dialog>
+<script>
+const paths=['M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z','M9 5H5v16h14V5h-4 M9 3h6v4H9z M9 12h6M9 16h4','M3 5h18v16H3z M7 3v4m10-4v4M3 10h18M8 15l3 3 5-5','M3 21h18M5 21V3h10v18m0-13h5v13M9 7h2m-2 4h2m-2 4h2','M3 7l9-5 9 5v10l-9 5-9-5z M3 7l9 5 9-5M12 12v10M8 4l9 5','M15 21v-2a6 4 0 0 0-12 0v2 M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M17 5q6 3 0 6m1 5q4 0 4 5','M4 20V10m7 10V4m7 16v-7','M3 6h18M3 12h18M3 18h18','M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6','M4 17h16l-2-4V9a6 6 0 0 0-12 0v4z M10 20q2 3 4 0M12 2v1','M12 5v14M5 12h14','M12 3L2 21h20z M12 10v4m0 3v.2','M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M12 6v6l4 2','M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M7 12l3 3 7-7','M6 6l12 12M6 18L18 6','M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5']
+const icon=i=>'<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[i]+'"/></svg>',e=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
+function date(n=0,x=new Date()){let a=new Date(x);a.setDate(a.getDate()+n);return [a.getFullYear(),String(a.getMonth()+1).padStart(2,'0'),String(a.getDate()).padStart(2,'0')].join('-')}
+const fmt=x=>new Date(x+'T12:00').toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric'});let today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Australia/Melbourne'}).format(new Date())
+const holidays=new Set(["2016-01-01", "2016-01-26", "2016-03-14", "2016-03-25", "2016-03-28", "2016-04-25", "2016-06-13", "2016-09-30", "2016-11-01", "2016-12-26", "2016-12-27", "2017-01-02", "2017-01-26", "2017-03-13", "2017-04-14", "2017-04-17", "2017-04-25", "2017-06-12", "2017-09-29", "2017-11-07", "2017-12-25", "2017-12-26", "2018-01-01", "2018-01-26", "2018-03-12", "2018-03-30", "2018-04-02", "2018-04-25", "2018-06-11", "2018-09-28", "2018-11-06", "2018-12-25", "2018-12-26", "2019-01-01", "2019-01-28", "2019-03-11", "2019-04-19", "2019-04-22", "2019-04-25", "2019-06-10", "2019-09-27", "2019-11-05", "2019-12-25", "2019-12-26", "2020-01-01", "2020-01-27", "2020-03-09", "2020-04-10", "2020-04-13", "2020-04-25", "2020-06-08", "2020-10-23", "2020-11-03", "2020-12-25", "2020-12-28", "2021-01-01", "2021-01-26", "2021-03-08", "2021-04-02", "2021-04-05", "2021-04-25", "2021-06-14", "2021-09-24", "2021-11-02", "2021-12-27", "2021-12-28", "2022-01-03", "2022-01-26", "2022-03-14", "2022-04-15", "2022-04-18", "2022-04-25", "2022-06-13", "2022-09-22", "2022-09-23", "2022-11-01", "2022-12-26", "2022-12-27", "2023-01-02", "2023-01-26", "2023-03-13", "2023-04-07", "2023-04-10", "2023-04-25", "2023-06-12", "2023-09-29", "2023-11-07", "2023-12-25", "2023-12-26", "2024-01-01", "2024-01-26", "2024-03-11", "2024-03-29", "2024-04-01", "2024-04-25", "2024-06-10", "2024-09-27", "2024-11-05", "2024-12-25", "2024-12-26", "2025-01-01", "2025-01-27", "2025-03-10", "2025-04-18", "2025-04-21", "2025-04-25", "2025-06-09", "2025-09-26", "2025-11-04", "2025-12-25", "2025-12-26", "2026-01-01", "2026-01-26", "2026-03-09", "2026-04-03", "2026-04-06", "2026-04-25", "2026-06-08", "2026-09-25", "2026-11-03", "2026-12-25", "2026-12-28", "2027-01-01", "2027-01-26", "2027-03-08", "2027-03-26", "2027-03-29", "2027-04-25", "2027-06-14", "2027-11-02", "2027-12-27", "2027-12-28", "2028-01-03", "2028-01-26", "2028-03-13", "2028-04-14", "2028-04-17", "2028-04-25", "2028-06-12", "2028-11-07", "2028-12-25", "2028-12-26", "2029-01-01", "2029-01-26", "2029-03-12", "2029-03-30", "2029-04-02", "2029-04-25", "2029-06-11", "2029-11-06", "2029-12-25", "2029-12-26", "2030-01-01", "2030-01-28", "2030-03-11", "2030-04-19", "2030-04-22", "2030-04-25", "2030-06-10", "2030-11-05", "2030-12-25", "2030-12-26", "2031-01-01", "2031-01-27", "2031-03-10", "2031-04-11", "2031-04-14", "2031-04-25", "2031-06-09", "2031-11-04", "2031-12-25", "2031-12-26", "2032-01-01", "2032-01-26", "2032-03-08", "2032-03-26", "2032-03-29", "2032-04-25", "2032-06-14", "2032-11-02", "2032-12-27", "2032-12-28", "2033-01-03", "2033-01-26", "2033-03-14", "2033-04-15", "2033-04-18", "2033-04-25", "2033-06-13", "2033-11-01", "2033-12-26", "2033-12-27", "2034-01-02", "2034-01-26", "2034-03-13", "2034-04-07", "2034-04-10", "2034-04-25", "2034-06-12", "2034-11-07", "2034-12-25", "2034-12-26", "2035-01-01", "2035-01-26", "2035-03-12", "2035-03-23", "2035-03-26", "2035-04-25", "2035-06-11", "2035-11-06", "2035-12-25", "2035-12-26", "2036-01-01", "2036-01-28", "2036-03-10", "2036-04-11", "2036-04-14", "2036-04-25", "2036-06-09", "2036-11-04", "2036-12-25", "2036-12-26"])
+const melbourneDate=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Australia/Melbourne'}).format(new Date())
+function businessDate(iso,n=5){
+ if(!iso)return ''
+ let x=new Date(iso+'T12:00:00')
+ if(!Number.isFinite(+x)||date(0,x)!==iso)return ''
+ while(n>0){x.setDate(x.getDate()+1);if(x.getDay()%6!==0&&!holidays.has(date(0,x)))n--}
+ return date(0,x)
+}
+function slaClass(d,now=today,next=businessDate(now,1)){
+ return !d?'Check date':d<now?'Overdue':d===now?'Due today':d===next?'Due next business day':'On track'
+}
+const opts=(list,val)=>list.map(a=>{let [v,l]=Array.isArray(a)?a:[a,a];return '<option value="'+e(v)+'" '+(v===val?'selected':'')+'>'+e(l)+'</option>'}).join('');
+function head(action){return '<div class=head><div><h1>Pulse work orders</h1><p>'+new Date().toLocaleDateString('en-AU',{timeZone:'Australia/Melbourne',weekday:'long',day:'numeric',month:'long',year:'numeric'})+'</p></div>'+action+'</div>'}
+function modal(title,html){box.innerHTML='<div class=row><h2>'+e(title)+'</h2><button class=plain aria-label="Close" onclick="box.close()">'+icon(14)+'</button></div>'+html;if(!box.open)box.showModal()}
+let woCode='',requests=[],lastImport='',pulseQuery='',slaFilter='',building=''
+function redactContact(value){
+ const refs=[]
+ return String(value||'').replace(/\b(?:WO|W\/O|work order|request|asset|task)\s*(?:ID|number|no\.?)?\s*[:#-]?\s*\d{6,12}\b/gi,x=>'\uE000'+(refs.push(x)-1)+'\uE001')
+ .replace(/[^\s<>()\[\],;:]+\s*@\s*[^\s<>()\[\],;:]+/gu,'[email removed]')
+ .replace(/\b(?:phone|mobile|mob|tel|fax|contact|call|ring|ext(?:ension)?|ph|pager|x)\b[ .:#-]*(?:\+?\d|\(\d)(?:[ ().-]*\d){2,14}\b/gi,'[number removed]')
+ .replace(/(?<![\d/])(?:\+?61[ .-]*(?:\(0\)[ .-]*)?|\(?0)[23478]\)?(?:[ .-]*\d){8}(?!\d)|\b(?:13[ .-]?\d{2}[ .-]?\d{2}|(?:1800|1300)(?:[ .-]*\d){6}|\d{4}[ .-]?\d{4}|\d{7,12})\b/g,'[number removed]')
+ .replace(/\b[\w.+-]+\s*\[at\]\s*[\w.-]+\.[a-z]{2,}\b/gi,'[email removed]')
+ .replace(/\uE000(\d+)\uE001/g,(_,i)=>refs[i]||'')
+}
+function abbreviated(raw){
+ const clean=redactContact(raw).replace(/\[[^\]]*\]|\([^)]*\)|<[^>]*>/g,' ').trim()
+ const parts=clean.split(',').map(x=>x.trim())
+ const name=(parts.length===2?parts[1]+' '+parts[0]:clean).replace(/^(?:Mr|Mrs|Ms|Miss|Dr|Prof)\.?\s+/i,'').trim()
+ const words=name.split(/\s+/).filter(x=>/^\p{L}[\p{L}\p{M}.’'-]*$/u.test(x))
+ if(!words.length)return ''
+ const first=Array.from(words[0])[0].toUpperCase()+'.'
+ if(words.length===1)return first
+ let i=words.length-1
+ while(i>1&&/^(?:van|der|de|del|la|le|di|da|von|den|dos|du)$/i.test(words[i-1]))i--
+ return first+' '+words.slice(i).join(' ')
+}
+function safeText(value,raw,short,number){
+ let s=value||''
+ if(raw){
+ const match=raw.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')
+ s=s.replace(new RegExp('(?<![\\p{L}\\d])'+match+'(?![\\p{L}\\d])','giu'),()=>short||'[requester]')
+ }
+ const digits=number.replace(/\D/g,'')
+ if(digits.length>=3&&digits.length<=15)s=s.replace(new RegExp('(?<!\\d)'+digits.split('').join('[ ().-]*')+'(?!\\d)','g'),'[number removed]')
+ return redactContact(s)
+}
+function parsePulse(source,include=false){
+const rows=[];let row=[],field='',quoted=false
+source=source.replace(/^\uFEFF/,'')
+
+// Pulse encloses descriptions containing commas but can leave embedded quotation marks unescaped.
+const lines=source.split(/\r\n|\n|\r/)
+if(lines[0]==="Request Status,WO Status,Referred To,Request ID,Requested Date/Time,Domain,Description,Priority,Department,Requested By,Phone,Asset No,Building Code,Floor,Room,Job Type,Job Sub Type,Billing Cost Centre,Expense Code,Task Number,Charge Type"){
+ source=lines.map((line,n)=>{
+ if(!n)return line
+ const parts=line.split(',')
+ if(parts.length<21)return line
+ const start=parts.slice(0,6),end=parts.slice(-14)
+ if([...start,...end].some(x=>x.includes('"')))return line
+ let d=parts.slice(6,-14).join(',')
+ if(d.startsWith('"')&&d.endsWith('"'))d=d.slice(1,-1).replaceAll('""','"')
+ else if(parts.length!==21)return line
+ return [...start,'"'+d.replaceAll('"','""')+'"',...end].join(',')
+ }).join('\n')
+}
+for(let i=0;i<=source.length;i++){
+ let c=source[i]??'\n'
+ if(c==='"'){
+ if(quoted&&source[i+1]==='"'){field+='"';i++}
+ else if(quoted&&(!source[i+1]||/[,\r\n]/.test(source[i+1])))quoted=false
+ else if(!quoted&&!field)quoted=true
+ else field+=c
+ }else if(!quoted&&[',','\n','\r'].includes(c)){
+ row.push(field.trim());field=''
+ if(c!==','){if(row.some(Boolean))rows.push(row);row=[]}
+ }else field+=c
+}
+if(quoted)throw Error('Unclosed quotation mark in CSV.')
+const head=rows.shift()||[],required=['Request ID','Request Status','Requested Date/Time','Domain','Building Code','Department','Priority','WO Status']
+if(required.some(k=>head.filter(h=>h===k).length!==1))throw Error('Choose the original Pulse Remote Request List CSV. A required heading is missing or duplicated.')
+if(!rows.length)throw Error('No requests found. The existing list has been kept.')
+const seen=new Set()
+return rows.map((r,i)=>{
+ const get=k=>(r[head.indexOf(k)]||'').replace(/^'/,'')
+ let id=get('Request ID'),domain=get('Domain'),key=JSON.stringify([domain,id]),when=get('Requested Date/Time')
+ if(!id||!domain||r.length!==head.length||seen.has(key))throw Error('Check CSV record '+(i+2)+' for missing fields or a duplicate request ID. Nothing imported.')
+ seen.add(key)
+ const m=when.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4}) (\d{1,2}):(\d{2})/)
+ const sla=m?businessDate(m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0')):''
+ const raw=get('Requested By'),requester=abbreviated(raw)
+ const cleaned=k=>safeText(get(k),raw,requester,get('Phone'))
+ return {id,domain,key,when,sla,time:m?+new Date(+m[3],m[2]-1,+m[1],+m[4],+m[5]):0,state:get('Request Status').replace(/^\[|\]$/g,'').trim()||'Unknown',wo:get('WO Status'),building:get('Building Code'),dept:get('Department'),priority:get('Priority'),floor:get('Floor'),room:get('Room'),asset:get('Asset No'),trade:get('Job Type'),hasDescription:include,requester,referred:cleaned('Referred To'),subtype:get('Job Sub Type'),centre:get('Billing Cost Centre'),expense:get('Expense Code'),task:get('Task Number'),charge:get('Charge Type'),description:include?cleaned('Description'):'',current:true}
+})
+}
+function comparePulse(fresh,old){
+ const before=new Map(old.map(r=>[r.key,r])),keys=new Set(fresh.map(r=>r.key))
+ let added=0,changed=0
+ const queues=new Set(fresh.map(r=>r.state))
+ const merged=fresh.map(r=>{
+ let o=before.get(r.key)
+ if(!o)added++
+ else if(Object.keys(r).some(k=>r[k]!==o[k]))changed++
+ return {...r,note:o?.note||'',flag:o?.flag||false,...memory[r.key]}
+ })
+ return {added,changed,all:merged.concat(old.filter(r=>!keys.has(r.key)).map(r=>queues.has(r.state)?{...r,current:false,description:''}:r))}
+}
+function importPulse(){
+ modal('Import accepted work orders','<p>Choose the full Accepted export from Remote Request List. Only use files approved for this device. Imported details stay in this tab.</p><br><label class=flex><input type=checkbox id=desc checked> Include descriptions, which may contain sensitive details</label><br><p>Requester names are shortened to an initial and surname. Contact columns are excluded. Automatic redaction can miss details in free text.</p><br><input style="width:100%" type=file accept=".csv" id=pick><div id=review></div>')
+ const picker=box.querySelector('#pick'),opt=box.querySelector('#desc'),review=box.querySelector('#review')
+ opt.onchange=()=>{picker.value='';review.innerHTML=''}
+ picker.onchange=async()=>{
+ review.innerHTML='';const includeDesc=opt.checked
+ if(!picker.files.length)return
+ picker.disabled=opt.disabled=true
+ try{
+ const bytes=await picker.files[0].arrayBuffer();let source
+ try{source=new TextDecoder('utf-8',{fatal:true}).decode(bytes)}catch{source=new TextDecoder('windows-1252').decode(bytes)}
+ const rows=parsePulse(source,includeDesc),fresh=rows.filter(r=>/^accepted$/i.test(r.state))
+ if(!fresh.length)throw Error('No accepted requests found. Export the Accepted list in Pulse. The existing list has been kept.')
+ const {added,changed,all}=comparePulse(fresh,requests)
+ review.innerHTML='<p><b>'+fresh.length+' accepted</b> · '+added+' new · '+changed+' updated · '+(fresh.length-added-changed)+' unchanged</p><p>'+ (rows.length-fresh.length)+' other requests skipped. This replaces the current list. '+all.filter(r=>!r.current).length+' missing jobs will be excluded from totals without marking them completed.</p><br><button class=primary>Load work orders</button>'
+ review.querySelector('button').onclick=()=>{requests=all.filter(r=>r.current);lastImport=new Date().toLocaleString('en-AU');pulseQuery=slaFilter=woCode=workflow=building='';box.close();pulseBoard()}
+ }catch(err){review.innerHTML='<p class=danger>'+e(err.message)+'</p>'}finally{picker.disabled=opt.disabled=false}
+ }
+}
+const slaGroups=['Active','Overdue','Due today','Due next business day','On track','Follow-up','Check date','Completed','All jobs']
+function pulseBoard(){
+const codes=[...new Set(requests.map(r=>r.wo).filter(Boolean))].sort()
+content.innerHTML=head('<div class="flex wrap"><button onclick="preferences()">Personal tracking</button><button class=primary onclick="importPulse()">'+icon(10)+'Import accepted CSV</button></div>')+
+'<div class=grid>'+slaGroups.slice(0,4).map((g,i)=>'<button class="card metric" style="border-color:'+(+slaFilter===i?'#866be4':'')+'" onclick="slaFilter='+i+';pulseBoard()"><span>'+g+'</span><b id="total'+i+'" style="color:'+['#6242cc','#c5304b','#b96007','#187474'][i]+'"></b></button>').join('')+'</div>'+
+'<div class=listbar><div class=pills>'+[0,7,8].map(i=>'<button aria-pressed="'+(i===+slaFilter)+'" onclick="selectList('+i+')">'+slaGroups[i]+' <span id="count'+i+'"></span></button>').join('')+'</div><div class=pills><button id=newFirst onclick="byDate(-1)">Newest first</button><button id=oldFirst onclick="byDate(1)">Oldest first</button></div></div>'+orderTools()+'<div class=filters><select aria-label="SLA and completion filter" onchange="slaFilter=+this.value;pulseBoard()">'+opts(slaGroups.map((s,i)=>[String(i),s]),String(+slaFilter))+'</select><select aria-label="Work order status" onchange="woCode=this.value;showRequests()"><option value="">All WO statuses</option>'+opts(codes.map(c=>[c,'WO '+c]),woCode)+'</select><select aria-label="My follow-up" onchange="workflow=this.value;if(workflow===&quot;progress:Completed&quot;){slaFilter=7;pulseBoard()}else if(+slaFilter===7&&workflow.startsWith(&quot;progress:&quot;)){slaFilter=0;pulseBoard()}else showRequests()"><option value="">All tracking</option>'+Object.entries(stages).map(([k,[label,...values]])=>'<optgroup label="'+label+'">'+opts([[':'+k,'Not tracked'],...values.map(v=>[k+':'+v,v])],workflow)+'</optgroup>').join('')+'</select><select aria-label="Building"  onchange="building=this.value;showRequests()"><option value="">All buildings</option>'+opts([...new Set(requests.map(r=>r.building).filter(Boolean))].sort(),building)+'</select><button onclick="sortBy=\'time\';direction=-1;pulseQuery=slaFilter=woCode=workflow=building=\'\';pulseBoard()">Reset filters</button>'+(requests.length?'<button class="push danger" onclick="clearPulse()">Clear list</button>':'')+'</div>'+
+'<details style="margin:12px 0 18px;font-size:14px"><summary style="cursor:pointer">Estimated SLA · 5 business days from request · Melbourne</summary><p>Day one is the next working day after the original request. The deadline is the end of day five. All accepted jobs use the same rule across priorities and WO codes. Completed jobs move out of Active and stay available in Completed while present in the export. Pulse status is unchanged. These estimates do not confirm an official breach or completion.</p><p>Weekends and Melbourne public holidays are excluded. Recurring holiday rules cover 2016–2036, with AFL Grand Final Friday dates through 2026. Future special dates may change.</p></details>'+
+'<div id=pulseRows></div><p>Use Move to reposition a job in this tab. Choose Manual order to return to that sequence after sorting. My progress records your own updates separately from Pulse. Imported records clear on reload. '+(remember?'Tracking is saved on this device and restored when matching requests are imported.':'Tracking stays in this tab. Choose Personal tracking to remember it on this device.')+'</p>'
+showRequests()
+}
+const sortFields=[['time','Received'],['id','Request ID'],['sla','Estimated due'],['progress','My progress'],['priority','Priority'],['building','Building'],['requester','Requested by'],['description','Description'],['dispatch','Sent'],['invoice','Invoice'],['dept','Department'],['wo','Pulse status']]
+let sortBy='time',direction=-1,customKeys=[],visibleJobs=[]
+sortFields.push(['manual','Manual order'])
+function selectList(n){slaFilter=n;workflow='';pulseQuery='';building=woCode='';pulseBoard()}
+function byDate(n){direction=n;sortBy='time';showRequests()}
+function moveJob(i,where){
+ if(!where)return
+ const ids=visibleJobs.map(r=>r.key),k=requests[i].key,pos=ids.indexOf(k)
+ if(pos<0)return
+ const dest={first:0,last:ids.length-1,up:Math.max(0,pos-1),down:Math.min(ids.length-1,pos+1)}[where]
+ ids.splice(pos,1);ids.splice(dest,0,k)
+ const shown=new Set(ids)
+ customKeys=ids.concat(customKeys.filter(key=>!shown.has(key)))
+ sortBy='manual';direction=1;showRequests()
+ const el=document.getElementById('pulseRows').querySelector('.scroll')
+ if(el){if(where==='first')el.scrollTop=0;else if(where==='last')el.scrollTop=el.scrollHeight;else el.querySelectorAll('tbody tr')[dest]?.scrollIntoView({block:'nearest'})}
+}
+const collator=new Intl.Collator('en-AU',{numeric:true,sensitivity:'base'})
+function changeOrder(field,reverse=false){
+ direction=reverse?-direction:1
+ sortBy=field
+ showRequests()
+}
+function directionLabel(){
+ if(sortBy==='time'||sortBy==='sla')return direction===1?'Oldest first':'Newest first'
+ if(sortBy==='id'||sortBy==='priority')return direction===1?'Lowest first':'Highest first'
+ return direction===1?'A to Z':'Z to A'
+}
+function orderHeader(key){
+ const title=sortFields.find(([name])=>name===key)[1],chosen=key===sortBy
+ return '<th aria-sort="'+(chosen?(direction===1?'ascending':'descending'):'none')+'"><button class="colsort" onclick="changeOrder(\''+key+'\',sortBy===\''+key+'\')">'+title+(chosen?(direction===1?' ↑':' ↓'):' ↕')+'</button></th>'
+}
+function compareOrders(a,b){
+ const x=a[sortBy],y=b[sortBy]
+ if(sortBy==="manual")return direction*(a.rank-b.rank)
+ if(!x&&y)return direction
+ if(!y&&x)return -direction
+ return direction*(collator.compare(x||'',y||'')||a.time-b.time||collator.compare(a.id,b.id)||a.i-b.i)
+}
+function orderTools(){
+ return '<div class="tools7"><label class="search7">'+icon(8)+'<input type=search id="findJob" aria-label="Search work orders" placeholder="Search ID, description, requester, notes or status…" value="'+e(pulseQuery)+'" oninput="pulseQuery=this.value;showRequests()"></label><div class="flex order7"><label for="sortField">Sort by</label><select id="sortField" onchange="changeOrder(this.value)">'+opts(sortFields,sortBy)+'</select><button id="reverseSort" title="Reverse sort order" onclick="changeOrder(sortBy,true)"></button></div></div>'
+}
+function normaliseQuery(value){return String(value).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()}
+function showRequests(){
+ const next=businessDate(today,1),terms=normaliseQuery(pulseQuery).split(/\s+/).filter(Boolean)
+ const base=requests.map((r,i)=>({...r,i,done:r.progress==='Completed',label:r.progress==='Completed'?'Completed':slaClass(r.sla,today,next)})).filter(r=>{
+ if(workflow&&(workflow.startsWith(':')?r[workflow.slice(1)]:r[workflow.split(':')[0]]!==workflow.split(':')[1]))return false
+ if(woCode&&woCode!==r.wo||building&&building!==r.building)return false
+ if(!terms.length)return true
+ const text=normaliseQuery([r.id,r.domain,r.wo,r.dept,r.asset,r.room,r.floor,r.trade,r.subtype,r.task,r.building,r.requester,r.description,r.note,r.when,r.progress,r.invoice,r.dispatch,r.quote,r.label,r.sla,r.priority,r.referred,r.flag?'flagged':''].join(' '))
+ return terms.every(t=>text.includes(t))
+ })
+ const match=(r,n)=>n===8||(!n?!r.done:n===5?r.flag&&!r.done:r.label===slaGroups[n])
+ for(const n of [0,7,8])document.getElementById('count'+n).textContent=requests.filter(r=>n===8||(n===7)===(r.progress==='Completed')).length
+ for(const [id,n] of [['newFirst',-1],['oldFirst',1]])document.getElementById(id).setAttribute('aria-pressed',String(sortBy==='time'&&direction===n))
+ for(let i=0;i<4;i++)document.getElementById('total'+i).textContent=base.filter(r=>match(r,i)).length
+ document.getElementById('sortField').value=sortBy
+ document.getElementById('reverseSort').textContent='⇅ Reverse order'
+ const ranks=new Map(customKeys.map((k,i)=>[k,i]))
+ if(sortBy==='manual')for(const r of base)r.rank=ranks.get(r.key)??ranks.size+r.i
+ const list=base.filter(r=>match(r,+slaFilter)).sort(compareOrders)
+ visibleJobs=list
+ const headers=['id','progress','sla','building','requester','description','dispatch','invoice','dept','wo','time','priority']
+ const rows=list.map(r=>{
+ const progress=r.done?'<span class="done7">✓ Completed</span>':e(r.progress||'—')
+ const colour=({'Overdue':'#ffe2e7','Due today':'#ffecd0','Due next business day':'#dfedff','On track':'#dcf6ee'}[r.label]||'#eee')
+ return '<tr data tabindex=0 onkeydown="if(event.target===this&&event.key===\'Enter\')this.click()" onclick="requestDetail('+r.i+')"><td>'+e(r.id)+(r.flag?' ★':'')+'</td><td onclick="event.stopPropagation()"><select class=move8 aria-label="Move '+e(r.id)+'" onchange="moveJob('+r.i+',this.value)"><option value="">Move…</option><option value=first>To top</option><option value=up>Up one</option><option value=down>Down one</option><option value=last>To bottom</option></select></td><td>'+progress+'</td><td>'+(r.sla?fmt(r.sla):'—')+(r.done?'':' &nbsp;<span class=badge style="background:'+colour+'">'+r.label+'</span>')+'</td>'+[r.building,r.requester,r.description,r.dispatch,r.invoice,r.dept,r.wo,r.when,r.priority].map(v=>'<td class=compact>'+(e(v)||'—')+'</td>').join('')+'</tr>'
+ }).join('')
+ const el=document.getElementById('pulseRows'),left=el.querySelector('.scroll')?.scrollLeft||0
+ el.innerHTML='<section class="card table"><div class=row><h2 aria-live="polite">Work orders ('+list.length+')</h2><small>'+(lastImport?'Imported '+lastImport:'No CSV loaded')+'</small></div>'+(list.length?'<div class=scroll><table><thead><tr>'+headers.map(k=>orderHeader(k)+(k==='id'?'<th>Move</th>':'')).join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div>':'<div class=empty>'+(requests.length?'No matching work orders. Try clearing your search or filters.':'In Pulse, export the full Accepted list to CSV.<br><br>Choose Import accepted CSV above to calculate deadlines.')+'</div>')+'</section>'
+ if(el.querySelector('.scroll'))el.querySelector('.scroll').scrollLeft=left
+}
+const stages={
+ dispatch:['Work order sent','Not sent','Sent','Acknowledged','Not required'],
+ quote:['Quote','Not required','Requested','Received','Approved','Declined'],
+ progress:['Work progress','Not started','Booked','In progress','On hold','Completed'],
+ invoice:['Invoice','Not required','Awaiting invoice','Received','Submitted for approval','Approved','Paid']
+}
+const storeName='sitewise-personal-v5'
+let memory={},remember=false,workflow='',activeIndex=-1,scrollYList=0,scrollTable=0
+try{
+ const raw=localStorage.getItem(storeName)
+ if(raw){memory=JSON.parse(raw);remember=true}
+}catch{}
+function toggleReader(change=true){
+ let dark=document.documentElement.classList.contains('dark')
+ if(change)dark=!dark
+ else try{dark=localStorage.getItem('sitewise-dark')==='yes'}catch{}
+ document.documentElement.classList.toggle('dark',dark)
+ const btn=document.getElementById('reader')
+ btn.innerHTML=(dark?'☀ Light mode':'☾ Dark reader')
+ btn.setAttribute('aria-pressed',String(dark))
+ if(change)try{localStorage.setItem('sitewise-dark',dark?'yes':'no')}catch{}
+}
+function saveMemory(){
+ if(!remember)return true
+ try{localStorage.setItem(storeName,JSON.stringify(memory));return true}catch{return false}
+}
+function preferences(){
+ modal('Personal tracking','<p>Pulse details, descriptions and abbreviated names are cleared on reload. Notes, flags and dropdowns can be saved against the Pulse domain and request ID in this browser on an approved device. They are not encrypted by Sitewise. Avoid confidential information in notes.</p><br><p>Keep the same file location and browser profile. Clearing browser data may remove saved tracking. Reimport the CSV to see matching entries.</p><br><button class="primary">'+(remember?'Remove saved tracking and use tab only':'Remember tracking on this device')+'</button><p role=status></p>')
+ box.querySelector('.primary').onclick=()=>{
+ try{
+ if(remember){localStorage.removeItem(storeName);remember=false}
+ else {remember=true;if(!saveMemory()){remember=false;throw Error()}}
+ box.close();if(activeIndex<0)pulseBoard();else updateFeedback(true)
+ }catch{box.querySelector('[role=status]').textContent='Could not change storage. Check browser settings.'}
+ }
+}
+function updateFeedback(ok){
+ const feedback=document.getElementById('feedback')
+ if(feedback)feedback.textContent=!ok?'Device save failed. Changes are in this tab only.':remember?'Saved on this device':'Saved for this tab only'
+}
+function finishJob(){
+ const f=document.getElementById('tracking')
+ f.elements.progress.value=f.elements.progress.value==='Completed'?'In progress':'Completed'
+ storeChanges();backToList()
+}
+function storeChanges(){
+ const r=requests[activeIndex],f=document.getElementById('tracking')
+ if(!r||!f)return
+ const values={note:f.elements.memo.value,flag:f.elements.flagged.checked}
+ for(const key of Object.keys(stages))values[key]=f.elements[key].value
+ document.getElementById('finish8').textContent=values.progress==='Completed'?'Reopen work order':'Mark completed'
+ memory[r.key]=values;Object.assign(r,values);const marker=document.querySelector('.deadline b');if(marker)marker.textContent=r.progress==='Completed'?'Completed':slaClass(r.sla)
+ updateFeedback(saveMemory())
+}
+function requestDetail(i){
+ const r=requests[i]
+ if(!r)return
+ if(activeIndex<0){
+ scrollYList=window.scrollY
+ const el=document.querySelector('.scroll');scrollTable=el?.scrollTop||0
+ history.pushState({detail:true},'','#work-order')
+ }
+ activeIndex=i
+ const groups=(title,items)=>'<section class="card data"><h2>'+title+'</h2><dl>'+Object.entries(items).map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+e(v||'—')+'</dd></div>').join('')+'</dl></section>'
+ content.innerHTML='<div class="row detailnav"><button onclick="backToList()">‹ &nbsp; Back to list</button><span class="muted">Pulse · Read-only</span></div>'+
+ '<div class=head><div><h1>Work order '+e(r.id)+'</h1><p>'+e([r.building,r.dept,r.trade].filter(Boolean).join(' · '))+'</p></div><div class="deadline"><b>'+(r.progress==='Completed'?'Completed':slaClass(r.sla))+'</b> · Estimated due '+(r.sla?fmt(r.sla):'—')+'</div></div>'+
+ '<div class=detailgrid><div class=stack><section class="card desc"><h2>Description</h2><div class=copy>'+e(r.description||(r.hasDescription?'No description in this export.':'Reimport with descriptions enabled to view this field.'))+'</div></section>'+
+ groups('Request details',{'Request ID':r.id,'Requested':r.when,'Request status':r.state,'WO status':r.wo,'Priority':r.priority,'Referred to':r.referred,'Job type':r.trade,'Job subtype':r.subtype,'Requested by':r.requester})+
+ groups('Location and asset',{'Domain':r.domain,'Building code':r.building,'Department':r.dept,'Floor':r.floor,'Room':r.room,'Asset number':r.asset})+
+ groups('Costs and references',{'Billing cost centre':r.centre,'Expense code':r.expense,'Task number':r.task,'Charge type':r.charge})+
+ '</div><form class="card personal" id=tracking onsubmit="return false"><div class=row><h2>My follow-up</h2><label class=flex><input type=checkbox name=flagged '+(r.flag?'checked':'')+'>Flag</label></div><p>Personal updates stay separate from Pulse. Keep contact details out of notes.</p><div class="fields stagefields">'+
+ Object.entries(stages).map(([k,[label,...choices]])=>'<label>'+label+'<select name="'+k+'">'+opts([['','Not tracked'],...choices],r[k]||'')+'</select></label>').join('')+
+ '<label class=wide>Notes<textarea name=memo placeholder="Actions taken, next steps or reminders…">'+e(r.note)+'</textarea></label></div><div class=row><small id=feedback role=status>'+(remember?'Autosave on this device':'Autosave in this tab only')+'</small><button class=link type=button onclick="preferences()">Storage settings</button></div><button type=button class=primary onclick="backToList()">Save &amp; return</button><button type=button class="link" id=finish8 onclick="finishJob()">'+(r.progress==='Completed'?'Reopen work order':'Mark completed')+'</button></form></div>'
+ const f=document.getElementById('tracking')
+ f.addEventListener('input',storeChanges);f.addEventListener('change',storeChanges)
+ window.scrollTo(0,0)
+}
+function backToList(){if(history.state?.detail)history.back();else restoreList()}
+function restoreList(){
+ if(activeIndex>=0&&requests[activeIndex]?.progress==='Completed'&&+slaFilter!==7&&+slaFilter!==8){slaFilter=0;workflow=''}
+ activeIndex=-1;pulseBoard()
+ const el=document.querySelector('.scroll');if(el)el.scrollTop=scrollTable
+ window.scrollTo(0,scrollYList)
+}
+function clearPulse(){
+ modal('Clear the imported list?','<p>Removes Pulse data from this tab. Tracking saved on your device is retained. Use Personal tracking to remove it.</p><br><button class=danger>Clear list</button>')
+ box.querySelector('.danger').onclick=()=>{requests=[];customKeys=[];visibleJobs=[];if(!remember)memory={};lastImport=pulseQuery=slaFilter=woCode=building=workflow='';box.close();pulseBoard()}
+}
+function checkDay(){const d=melbourneDate();if(d!==today){today=d;if(activeIndex<0)pulseBoard();else requestDetail(activeIndex)}}
+if(typeof window!=='undefined'){
+ toggleReader(false)
+ if(location.hash==='#work-order')history.replaceState(null,'',location.href.split('#')[0])
+ window.addEventListener('popstate',()=>{if(activeIndex>=0)restoreList()})
+ setInterval(checkDay,60000);window.addEventListener('focus',checkDay)
+}
+pulseBoard()
+</script></html>
